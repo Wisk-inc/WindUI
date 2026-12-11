@@ -1,0 +1,11 @@
+{
+  "name": "foxfire-character-chat",
+  "private": true,
+  "description": "Builds the single-file frontend bundle (dist/app.js + dist/app.css) used by the web server and the notebook widget.",
+  "scripts": {
+    "build": "node tools/build_frontend.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
